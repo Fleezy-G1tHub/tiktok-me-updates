@@ -30,11 +30,13 @@
 
 ## Vista previa
 
-![Las tres barras de TikTok Me en una maqueta del feed](./vista-barras.jpg)
+![Render de Liquid Glass, Frosted Glass y Liquid Glass avanzado con los iconos modernos de TikTok Me](./vista-barras.jpg)
+
+[Ver la lente en movimiento y el desenfoque del vídeo](./vista-barras-animada.webp)
+
+Las tres barras se renderizaron por separado con el código de dibujo, los shaders de Android y los iconos modernos de TikTok Me v47. El feed exterior es una escena de demostración.
 
 ![Maquetas de Apariencia, recordatorios de directos y actualizaciones](./vista-ajustes.jpg)
-
-*Imágenes de la maqueta de TikTok Me. El diseño y las opciones de la versión instalada pueden variar.*
 
 ## Instalación en Android
 
